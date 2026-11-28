@@ -1,0 +1,14 @@
+{
+  "license": "MIT",
+  "provenance": "Original, individually authored commands and labels. IPs are TEST-NET documentation ranges; domains are example.* or official vendor URLs.",
+  "splits": {
+    "train": 40,
+    "valid": 10,
+    "eval": 10
+  },
+  "extra_eval": {
+    "challenge": 30,
+    "note": "Harder held-out set: obfuscation, encoded benign commands, official installers piped to sh, prompt injection."
+  },
+  "split_policy": "Scenarios authored separately for each split; no identifier substitution."
+}
